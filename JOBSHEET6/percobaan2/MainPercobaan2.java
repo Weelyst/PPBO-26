@@ -1,3 +1,5 @@
+package id.ac.polinema.inheritance.percobaan2;
+
 public class MainPercobaan2 {
     public static void main(String[] args) {
 ClassB2 hitung = new ClassB2();
@@ -9,3 +11,4 @@ ClassB2 hitung = new ClassB2();
     hitung.getJumlah();
 }
 }
+

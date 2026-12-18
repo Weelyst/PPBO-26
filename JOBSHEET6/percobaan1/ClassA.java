@@ -1,3 +1,5 @@
+package id.ac.polinema.inheritance.percobaan1;
+
 public class ClassA {
 public int x;
 public int y;

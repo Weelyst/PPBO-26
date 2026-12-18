@@ -1,3 +1,5 @@
+package id.ac.polinema.inheritance.percobaan5;
+
 public class Laptop extends Komputer {
     protected int resolusiLayar;
         public Laptop(String merk, int memory, int cpu, int resolusi) {

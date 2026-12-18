@@ -1,3 +1,5 @@
+package id.ac.polinema.inheritance.percobaan2;
+
 public class ClassA2 {
     
 private int x;
@@ -20,5 +22,6 @@ this.y = y;
     return y;
         }
     }
+
 
 

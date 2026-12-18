@@ -1,3 +1,5 @@
+package id.ac.polinema.inheritance.percobaan2;
+
 public class ClassB2 extends ClassA2 {
     private int z;
     public void setZ(int z) {
@@ -10,3 +12,4 @@ public class ClassB2 extends ClassA2 {
     System.out.println("jumlah: " + (getX() + getY() + z));
     }
 }
+

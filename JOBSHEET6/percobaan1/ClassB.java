@@ -1,3 +1,5 @@
+package id.ac.polinema.inheritance.percobaan1;
+
 public class ClassB extends ClassA {
     public int z;
         public void getNilaiZ() {

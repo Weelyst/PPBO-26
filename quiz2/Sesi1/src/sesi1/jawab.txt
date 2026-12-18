@@ -1,0 +1,9 @@
+1.Mengapa class induk semua paket dibuat abstract class, bukan class biasa dan bukan
+interface?
+ karena abstract class dapat di expansi menjadi class yang lebih spesifik
+
+2. Mengapa kemampuan dapat dilacak dan dapat diasuransikan dibuat sebagai dua
+interface terpisah, bukan dimasukkan ke class induk atau digabung menjadi satu
+interface?
+
+   Karena dapat dilacak dan dapat diasuransikan dua hal yang berbeda, sehingga dibuat dua interface terpisah agar fleksibel

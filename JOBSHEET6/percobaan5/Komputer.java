@@ -1,3 +1,5 @@
+package id.ac.polinema.inheritance.percobaan5;
+
 public class Komputer {
     protected String merk;
 protected int kapasitasMemory;
@@ -16,3 +18,4 @@ public void nyalakanKomputer() {
 System.out.println("Komputer " + merk + " dinyalakan");
 }
 }
+

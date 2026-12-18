@@ -1,3 +1,5 @@
+package id.ac.polinema.inheritance.percobaan3;
+
 public class Tabung extends Bangun {
     protected int t;
     protected int r = 5;
@@ -24,3 +26,4 @@ public class Tabung extends Bangun {
     System.out.println("super.r = " + super.r);
 }
 }
+

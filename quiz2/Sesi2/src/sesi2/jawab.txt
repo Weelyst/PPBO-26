@@ -1,0 +1,5 @@
+1. Ketika getTotalFee() dipanggil pada loket yang berisi FreeShipment, maka method
+   yang dipanggil di dalam Shipment akan memanggil calculateFee() dari FreeShipment.
+   Karena FreeShipment override calculateFee() dengan throw new
+   UnsupportedOperationException(), program akan melempar exception tersebut, objek FreeShipment tidak bisa diperlakukan sebagai Shipment yang benar
+

@@ -1,3 +1,5 @@
+package id.ac.polinema.inheritance.percobaan5;
+
 public class Mainpercobaan5 {
     public static void main(String[] args) {
         Desktop desk = new Desktop("Dell", 2048, 3500, "Canon");
